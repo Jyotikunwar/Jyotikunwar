@@ -3,7 +3,7 @@
 Hey, I’m **Jyoti Kunwar (Jyoti IT)** 👋  
 A passionate **Full Stack Web Developer** from **Kathmandu, Nepal 🇳🇵** who enjoys building modern web applications with **Next.js, TypeScript, React, JavaScript, PHP, and Java**.
 
-- 🔭 Featured Projects: **[Digital Menu](https://digital-menu-t97v.vercel.app)** · **[Sakshya](https://sakshya-eta.vercel.app)** · **[Room Rental System](https://github.com/Jyotikunwar/Room-Rental-management-system)** · **[E-Commerce Website](https://github.com/Jyotikunwar/E-commerce-website)**
+- 🔭 Featured Projects: **[Sakshya](https://sakshya-eta.vercel.app)** · **[Room Rental System](https://github.com/Jyotikunwar/Room-Rental-management-system)** · **[E-Commerce Website](https://github.com/Jyotikunwar/E-commerce-website)**
 - 🌱 Currently exploring **Next.js & Full Stack TypeScript**
 - 💬 Ask me about **Next.js, TypeScript, JavaScript, PHP, Java**
 
